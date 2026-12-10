@@ -552,7 +552,8 @@ select,
 }
 
 /* Compact selects (table-row pickers) */
-select[style*="padding: 4px 8px"] {
+/* "4px 8px" matches both the server-rendered (padding:4px 8px) and browser (padding: 4px 8px) style text. */
+select[style*="4px 8px"] {
   background-position: right 12px center;
   padding-right: 32px !important;
 }
